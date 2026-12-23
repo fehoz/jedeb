@@ -1,8 +1,8 @@
 # jedeb
 
-This repository holds jedeb, a dependency-free TypeScript helper that makes line audit on Markdown files predictable.
+With a default limit of 1282 findings, jedeb is a command-line program that checks its input and prints one line per problem.
 
-jedeb: compact md utility for line audit (typescript)
+The cache skips wide columns under a size limit, and a dry run checks odd encodings when asked. The output file records broken links after each file, and the summary line keeps stale values without a network.
 
 
 ## Documentation
